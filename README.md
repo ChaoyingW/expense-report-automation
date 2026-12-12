@@ -41,3 +41,25 @@ Each month, replace the input file and run the script again. The report and char
 - `shop_expenses.xlsx`: input file (sample data)
 - `expense_report.xlsx`: report created by the script
 - `expense_pie.png`: pie chart created by the script
+- `Lesson_24_make_months.py`: creates three monthly sample files (October to December)
+- `Lesson_25_compare_months.py`: finds all monthly files, combines them, and compares months
+- `expenses_2026_10.csv`, `expenses_2026_11.csv`, `expenses_2026_12.csv`: monthly input files (sample data)
+- `monthly_comparison.xlsx`: comparison table created by the script
+- `monthly_comparison.png`: bar chart created by the script
+
+## Monthly Comparison (Lessons 24-25)
+
+The script finds every file named `expenses_2026_*.csv`, combines them, and builds a pivot table by category and month. New months are picked up automatically, with no code changes.
+
+| Category | Oct | Nov | Dec |
+|---|---|---|---|
+| Food | 1850 | 1980 | 2210 |
+| Rent | 2500 | 2500 | 2500 |
+| Supplies | 140 | 155 | 180 |
+| Utilities | 260 | 295 | 340 |
+| **Total** | **4750** | **4930** | **5230** |
+
+Total spending rose about 10% from October to December. Rent stayed the same; Food grew the most (+360).
+
+![Monthly expenses bar chart](monthly_comparison.png)
+  
